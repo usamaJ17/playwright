@@ -1,0 +1,5 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","3621","get started link","chromium","Tue Aug 05 14:17:57 PKT 2025","passed","Tue Aug 05 14:18:01 PKT 2025","","example.spec.ts","",""
+"","10775","regression_currency_switch_001: Full Currency Switch Validation","chromium","Tue Aug 05 14:17:57 PKT 2025","passed","Tue Aug 05 14:18:08 PKT 2025","Currency Switch Validation","currency-switch/regression_currency_switch_001.spec.ts","",""
+"","3845","has title","chromium","Tue Aug 05 14:17:57 PKT 2025","passed","Tue Aug 05 14:18:01 PKT 2025","","example.spec.ts","",""
+"","5408","smoke_ats_001: Verify Eyes Category in Skincare Shows Correct Products","chromium","Tue Aug 05 14:17:57 PKT 2025","passed","Tue Aug 05 14:18:03 PKT 2025","Verify Eyes Category","verify-eyes-category/smoke_ats_001.spec.ts","",""
