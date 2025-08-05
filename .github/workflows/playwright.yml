@@ -22,7 +22,7 @@ jobs:
       - name: Install Allure dependencies
         run: npm install --save-dev allure-playwright allure-commandline
       - name: Run Playwright tests
-        run: npx playwright test --reporter=line,allure-playwright --headless
+        run: npx playwright test --reporter=line,allure-playwright
       - name: Generate Allure Report
         run: npx allure generate allure-results --clean
       - name: Upload Allure Report
